@@ -1,0 +1,55 @@
+{
+  "name": "web-mrz-reader-react",
+  "version": "1.0.0",
+  "description": "React wrapper for web-mrz-reader — MRZ OCR component for React apps.",
+  "type": "module",
+  "main": "./dist/web-mrz-reader-react.js",
+  "module": "./dist/web-mrz-reader-react.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/web-mrz-reader-react.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --emitDeclarationOnly && vite build --emptyOutDir false",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mrz",
+    "ocr",
+    "passport",
+    "react",
+    "tesseract",
+    "web-mrz-reader"
+  ],
+  "author": "ilhan negis",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eringen/web-mrz-reader-react.git"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "web-mrz-reader": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "typescript": "^5.7.3",
+    "vite": "^7.3.1",
+    "web-mrz-reader": "file:../web-mrz/web-mrz-reader-2.0.0.tgz"
+  }
+}
