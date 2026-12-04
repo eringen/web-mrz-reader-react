@@ -1,13 +1,15 @@
-import { defineConfig } from 'vite';
+import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [react()],
-  build: {
+  test: { environment: 'jsdom', include: ['tests/**/*.test.tsx'] },
+  build: mode === 'demo' ? { outDir: 'demo-dist' } : {
+    copyPublicDir: false,
     lib: {
       entry: resolve(__dirname, 'src/index.ts'),
       name: 'WebMRZReact',
@@ -17,6 +19,7 @@ export default defineConfig({
     rollupOptions: {
       external: ['react', 'react-dom', 'react/jsx-runtime', 'web-mrz-reader'],
       output: {
+        banner: '"use client";',
         globals: {
           react: 'React',
           'react-dom': 'ReactDOM',
@@ -26,4 +29,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

@@ -12,7 +12,8 @@
     "declaration": true,
     "declarationDir": "dist",
     "emitDeclarationOnly": true,
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "types": ["vite/client", "node"]
   },
-  "include": ["src/index.ts"]
+  "include": ["src/**/*.ts", "src/**/*.tsx", "tests/**/*.tsx", "vite.config.ts"]
 }
