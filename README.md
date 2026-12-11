@@ -2,14 +2,14 @@
 
 React wrapper for [web-mrz-reader](https://www.npmjs.com/package/web-mrz-reader) — MRZ OCR component for React apps.
 
-This guide matches wrapper 1.0.1. It supports React 18 and later; CI covers
+This guide matches wrapper 1.0.2. It supports React 18 and later; CI covers
 React 18 and 19. Core `^2.0.4` is the declared peer range, and core 2.0.5 adds
 the animated guide. The examples below select that version line explicitly.
 
 ## Install
 
 ```bash
-npm install web-mrz-reader-react@^1.0.1 web-mrz-reader@^2.0.5 tesseract.js@^5.1.1
+npm install web-mrz-reader-react@^1.0.2 web-mrz-reader@^2.0.6 tesseract.js@^5.1.1
 ```
 
 Install into an existing React app with `react` and `react-dom` 18 or later.

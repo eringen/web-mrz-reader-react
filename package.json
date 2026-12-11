@@ -1,6 +1,6 @@
 {
   "name": "web-mrz-reader-react",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "React wrapper for web-mrz-reader — MRZ OCR component for React apps.",
   "type": "module",
   "main": "./dist/web-mrz-reader-react.js",
